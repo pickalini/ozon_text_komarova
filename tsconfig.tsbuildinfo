@@ -1,0 +1,14 @@
+{
+  "root": [
+    "./nuxt.config.ts",
+    "./app/composables/useexpenses.ts",
+    "./app/constants/categories.ts",
+    "./app/types/expense.ts",
+    "./app/app.vue",
+    "./app/components/expenseform.vue",
+    "./app/components/expenselist.vue",
+    "./app/components/summaryblock.vue"
+  ],
+  "errors": true,
+  "version": "5.9.3"
+}

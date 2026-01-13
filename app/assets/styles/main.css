@@ -17,7 +17,9 @@ body {
   margin: 0 auto;
   padding: 16px;
 }
-
+h2 {
+  margin-top: 0;
+}
 .card {
   background: #fff;
   border: 1px solid #ddd;
@@ -61,4 +63,155 @@ button:disabled {
 .error {
   color: #b00020;
   font-size: 12px;
+}
+
+.expense-form__title {
+  margin-top: 0;
+}
+
+.expense-form__form {
+  display: grid;
+  gap: 12px;
+}
+
+.expense-form__field {
+  display: grid;
+  gap: 6px;
+}
+
+.expense-form__label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.expense-form__input {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.expense-form__input--invalid {
+  border-color: #b00020;
+}
+
+.expense-form__error {
+  color: #b00020;
+  font-size: 12px;
+}
+
+.expense-form__submit {
+  align-self: start;
+  padding: 6px 12px;
+}
+
+.expense-list__table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.expense-list__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /*по ширине контейнера*/
+}
+
+.expense-list__th,
+.expense-list__td {
+  padding: 12px 10px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #e6e6e6;
+  white-space: nowrap;
+}
+
+.expense-list__th {
+  font-weight: 600;
+}
+
+.expense-list__th--right,
+.expense-list__td--right {
+  text-align: right;
+}
+
+.expense-list__th--center,
+.expense-list__td--center {
+  text-align: center;
+}
+
+.expense-list__td:nth-child(3) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.expense-list__th:nth-child(1),
+.expense-list__td:nth-child(1) {
+  width: 120px; /* дата */
+}
+
+.expense-list__th:nth-child(2),
+.expense-list__td:nth-child(2) {
+  width: 160px; /* категория */
+}
+
+.expense-list__th:nth-child(4),
+.expense-list__td:nth-child(4) {
+  width: 120px; /* сумма */
+}
+
+.expense-list__th:nth-child(5),
+.expense-list__td:nth-child(5) {
+  width: 90px; /* удалить */
+}
+
+.expense-list__remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.expense-list__remove:hover {
+  background: #f6f6f6;
+}
+
+.summary__title {
+  margin: 0 0 12px;
+}
+
+.summary__total {
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.summary__subtitle {
+  margin: 0 0 8px;
+}
+
+.summary__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.summary__item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summary__name {
+  opacity: 0.85;
+}
+
+.summary__sum {
+  font-weight: 600;
 }

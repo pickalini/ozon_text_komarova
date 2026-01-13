@@ -5,6 +5,6 @@ export type Expense = {
   amount: number;
   category: CategoryId;
   description: string;
-  date: string; // YYYY-MM-DD (из input type="date")
-  createdAt: string; // ISO (new Date().toISOString())
+  date: string;
+  createdAt: string;
 };

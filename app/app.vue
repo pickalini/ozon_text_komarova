@@ -1,16 +1,21 @@
 <script setup lang="ts">
-import { CATEGORIES } from "./constants/categories";
+import "./assets/styles/main.css";
+import ExpenseForm from "./components/ExpenseForm.vue";
+import SummaryBlock from "./components/SummaryBlock.vue";
+import ExpenseList from "./components/ExpenseList.vue";
 </script>
 
 <template>
   <div class="container">
     <h1>Expense Tracker</h1>
 
-    <div class="card">
-      <div>Категории (тест):</div>
-      <ul>
-        <li v-for="c in CATEGORIES" :key="c.id">{{ c.id }} — {{ c.name }}</li>
-      </ul>
+    <div style="display: grid; gap: 16px">
+      <div style="display: grid; gap: 16px; grid-template-columns: 1fr 1fr">
+        <ExpenseForm />
+        <SummaryBlock />
+      </div>
+
+      <ExpenseList />
     </div>
   </div>
 </template>
