@@ -215,3 +215,37 @@ button:disabled {
 .summary__sum {
   font-weight: 600;
 }
+
+.expense-list__filters {
+  margin-bottom: 12px;
+  display: flex;
+  gap: 16px;
+}
+
+.expense-list__filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expense-list__select {
+  padding: 4px 8px;
+}
+.expense-list__input {
+  padding: 4px 8px;
+}
+
+.chart__title {
+  margin: 0 0 12px;
+}
+
+.chart__container {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart__empty {
+  opacity: 0.7;
+}

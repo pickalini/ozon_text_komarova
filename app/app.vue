@@ -3,6 +3,7 @@ import "./assets/styles/main.css";
 import ExpenseForm from "./components/ExpenseForm.vue";
 import SummaryBlock from "./components/SummaryBlock.vue";
 import ExpenseList from "./components/ExpenseList.vue";
+import ExpensesChart from "./components/ExpensesChart.vue";
 </script>
 
 <template>
@@ -16,6 +17,7 @@ import ExpenseList from "./components/ExpenseList.vue";
       </div>
 
       <ExpenseList />
+      <ExpensesChart />
     </div>
   </div>
 </template>

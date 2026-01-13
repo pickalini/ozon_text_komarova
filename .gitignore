@@ -18,6 +18,9 @@ logs
 .fleet
 .idea
 
+# TypeScript cache
+*.tsbuildinfo
+
 # Local env files
 .env
 .env.*
